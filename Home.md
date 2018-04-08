@@ -1,1 +1,1 @@
-install - `devtools::install_github("nolanlab/spade")`
+install - `devtools::install_github("olimora/mySPADE")`
